@@ -1,15 +1,24 @@
 Welcome to the ngx-chat wiki!
 
-* [First steps](https://github.com/pazz-dot-com/ngx-chat/#user-content-installation-and-usage)
-* [Manipulating server managed roster items, e.g. transforming names or adding avatars](#user-content-manipulating-server-managed-roster-items-eg-transforming-names-or-adding-avatars)
-* [Providing a custom contact source](#user-content-providing-a-custom-contact-source)
-* [Adding own translations](#user-content-adding-own-translations)
+* API
+  * [ChatService](#user-content-chatservice)
+* [FAQ's](#user-content-faqs)
+  * [First steps](https://github.com/pazz-dot-com/ngx-chat/#user-content-installation-and-usage)
+  * [Manipulating server managed roster items, e.g. transforming names or adding avatars](#user-content-manipulating-server-managed-roster-items-eg-transforming-names-or-adding-avatars)
+  * [Providing a custom contact source](#user-content-providing-a-custom-contact-source)
+  * [Adding own translations](#user-content-adding-own-translations)
 
-# Manipulating server managed roster items, e.g. transforming names or adding avatars
+## API
+
+### ChatService
 TBD
 
-# Providing a custom contact source
+## FAQ's
+### Manipulating server managed roster items, e.g. transforming names or adding avatars
 TBD
 
-# Adding own translations
+### Providing a custom contact source
+TBD
+
+### Adding own translations
 TBD
