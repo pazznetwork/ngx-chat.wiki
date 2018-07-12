@@ -1,6 +1,6 @@
 Welcome to the ngx-chat wiki!
 
-* API
+* [API](#user-content-api)
   * [ChatService](#user-content-chatservice)
 * [FAQ's](#user-content-faqs)
   * [First steps](https://github.com/pazz-dot-com/ngx-chat/#user-content-installation-and-usage)
