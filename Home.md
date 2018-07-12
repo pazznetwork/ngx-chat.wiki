@@ -2,6 +2,7 @@ Welcome to the ngx-chat wiki!
 
 * [API](#user-content-api)
   * [ChatService](#user-content-chatservice)
+  * [ChatComponent (ngx-chat)](#user-content-chatcomponent-ngx-chat)
 * [FAQ's](#user-content-faqs)
   * [First steps](https://github.com/pazz-dot-com/ngx-chat/#user-content-installation-and-usage)
   * [Manipulating server managed roster items, e.g. transforming names or adding avatars](#user-content-manipulating-server-managed-roster-items-eg-transforming-names-or-adding-avatars)
@@ -11,6 +12,9 @@ Welcome to the ngx-chat wiki!
 ## API
 
 ### ChatService
+TBD
+
+### ChatComponent (ngx-chat)
 TBD
 
 ## FAQ's
