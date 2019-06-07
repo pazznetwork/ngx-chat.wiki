@@ -1,6 +1,8 @@
+**The last supported version for Angular 6 is 0.3.2**  
 First of all, install ngx-chat and dependencies via npm:
+
 ```bash
-npm install --save @pazznetwork/ngx-chat @xmpp/client@~0.3.0 @angular/cdk@~6.0.0
+npm install --save @pazznetwork/ngx-chat@0.3.2 @xmpp/client@~0.3.0 @angular/cdk@~6.0.0
 ```
 
 After that, import ngx-chat in your root module:
